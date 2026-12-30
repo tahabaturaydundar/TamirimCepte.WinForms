@@ -1,0 +1,6 @@
+C:\Users\BTAHA\Downloads\TamirimCepte.WinForms\TamirimCepte.WinForms\bin\Debug\TamirimCepte.WinForms.exe.config
+C:\Users\BTAHA\Downloads\TamirimCepte.WinForms\TamirimCepte.WinForms\bin\Debug\TamirimCepte.WinForms.exe
+C:\Users\BTAHA\Downloads\TamirimCepte.WinForms\TamirimCepte.WinForms\bin\Debug\TamirimCepte.WinForms.pdb
+C:\Users\BTAHA\Downloads\TamirimCepte.WinForms\TamirimCepte.WinForms\obj\Debug\TamirimCepte.WinForms.csprojResolveAssemblyReference.cache
+C:\Users\BTAHA\Downloads\TamirimCepte.WinForms\TamirimCepte.WinForms\obj\Debug\TamirimCepte.WinForms.exe
+C:\Users\BTAHA\Downloads\TamirimCepte.WinForms\TamirimCepte.WinForms\obj\Debug\TamirimCepte.WinForms.pdb
